@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #12182B;
+    color: #EFEFEF;
+}
+
+h1 {
+    color: #4A90E2;
+    text-shadow: 0 0 10px rgba(74, 144, 226, 0.5);
+}
+
+#puzzle-container {
+    position: relative;
+    width: 425px; /* (100px * 4) + (5px * 5) */
+    height: 425px;
+    border: 5px solid #4A90E2;
+    background-color: #1F2947;
+    padding: 0;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.puzzle-tile {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background: linear-gradient(145deg, #2a3a65, #1f2947);
+    border: 1px solid #4A90E2;
+    border-radius: 8px;
+    font-size: 2.5em;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    user-select: none;
+    transition: top 0.3s ease-in-out, left 0.3s ease-in-out;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.puzzle-tile.empty {
+    background: none;
+    border: none;
+    cursor: default;
+    box-shadow: none;
+}
+
+#shuffle-button {
+    margin-top: 25px;
+    padding: 12px 25px;
+    font-size: 1.2em;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    color: #EFEFEF;
+    background-color: #4A90E2;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    box-shadow: 0 4px 10px rgba(74, 144, 226, 0.4);
+}
+
+#shuffle-button:hover {
+    background-color: #357ABD;
+    transform: translateY(-2px);
+}
+
+#win-message {
+    margin-top: 20px;
+    font-size: 2em;
+    color: #50E3C2;
+    font-weight: bold;
+    text-shadow: 0 0 15px rgba(80, 227, 194, 0.7);
+    transition: opacity 0.5s ease-in-out;
+    opacity: 1;
+}
+
+.hidden {
+    opacity: 0;
+    display: none;
+}
